@@ -51,4 +51,8 @@ def place_market_order(base_token, quote_token, amount, side):
     return order_id
 
 # User-side call:
-place_market_order("USDC", "SOL", 5.0, "buy")
+if __name__ == '__main__':
+    amount = input("Enter amount(SOL): ")
+    side = input("Buy/Sell: ").lower()
+
+    place_market_order("USDC", "SOL", amount, side)
